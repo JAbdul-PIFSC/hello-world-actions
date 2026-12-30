@@ -1,12 +1,8 @@
-name: Hello World Runner Test
-
-on:
-  push:
-  workflow_dispatch:
-
+name: hello-world
+on: push
 jobs:
-  ping:
-    runs-on: ubuntu-24.04
+  my-job:
+    runs-on: ubuntu-latest
     steps:
-      - name: Print runner info
-        run: echo "Hello World from $(hostname) running $(uname -sr)"
+      - name: my-step
+        run: echo "Hello World!"
